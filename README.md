@@ -16,7 +16,6 @@ Wird pdflatex nicht gefunden, zeigt Schritt 1 einen Hinweis. Über „pdflatex-P
 ## Starten unter Linux
 
 ```bash
-cd tk
 chmod +x start.sh    # nur beim ersten Mal
 ./start.sh           # oder: bash start.sh
 ```
@@ -28,7 +27,6 @@ Eine `.venv`, die unter Windows angelegt wurde, passt nicht zu Linux. Das Skript
 ## Starten aus dem Quelltext
 
 ```powershell
-cd tk
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-tk-dev.txt
 .\.venv\Scripts\python.exe -m serienbrief_tk
@@ -55,20 +53,20 @@ pdflatex läuft mit `-no-shell-escape`. Die Excel-Datei und die Vorlage werden n
 ## Build der .exe
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tk\build_exe.ps1
+powershell -ExecutionPolicy Bypass -File build_exe.ps1
 ```
 
-Das Ergebnis liegt in `tk\dist\serienbrief-tk.exe`. Die Datei ist eine Einzeldatei ohne Konsolenfenster. pdflatex ist nicht enthalten. Das Skript blendet MiKTeX-Einträge aus dem PATH aus, damit PyInstaller keine DLLs aus dem MiKTeX-Ordner aufnimmt.
+Das Ergebnis liegt in `dist\serienbrief-tk.exe`. Die Datei ist eine Einzeldatei ohne Konsolenfenster. pdflatex ist nicht enthalten. Das Skript blendet MiKTeX-Einträge aus dem PATH aus, damit PyInstaller keine DLLs aus dem MiKTeX-Ordner aufnimmt.
 
 ## Aufräumen
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File tk\aufraeumen.ps1                # Trockenlauf, löscht nichts
-powershell -NoProfile -ExecutionPolicy Bypass -File tk\aufraeumen.ps1 -Ausfuehren    # löscht .venv, build, .pytest_cache, __pycache__
-powershell -NoProfile -ExecutionPolicy Bypass -File tk\aufraeumen.ps1 -Ausfuehren -MitExe   # zusätzlich dist\ mit der .exe
+powershell -NoProfile -ExecutionPolicy Bypass -File aufraeumen.ps1                # Trockenlauf, löscht nichts
+powershell -NoProfile -ExecutionPolicy Bypass -File aufraeumen.ps1 -Ausfuehren    # löscht .venv, build, .pytest_cache, __pycache__
+powershell -NoProfile -ExecutionPolicy Bypass -File aufraeumen.ps1 -Ausfuehren -MitExe   # zusätzlich dist\ mit der .exe
 ```
 
-Das Skript löscht nur innerhalb von `tk/`. Quellcode, Tests, Requirements und Build-Skripte bleiben.
+Quellcode, Tests, Requirements und Build-Skripte bleiben.
 
 ## Tests
 
@@ -90,8 +88,6 @@ Tests mit der Markierung `latex` werden übersprungen, wenn pdflatex fehlt.
 | pytest | MIT | Tests (nur Entwicklung) |
 | hypothesis | MPL-2.0 | Property-Tests (nur Entwicklung) |
 | PyInstaller | GPL mit Ausnahme für Programme (Bootloader) | Build der .exe (nur Build) |
-
-PyMuPDF (AGPL) wird nicht verwendet. Ein Test prüft das.
 
 ## Bekannte Grenzen
 
