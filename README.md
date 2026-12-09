@@ -71,7 +71,6 @@ Quellcode, Tests, Requirements und Build-Skripte bleiben.
 ## Tests
 
 ```powershell
-cd tk
 .\.venv\Scripts\python.exe -m pytest tests                # ohne pdflatex
 .\.venv\Scripts\python.exe -m pytest tests -m latex       # mit echtem pdflatex
 ```
