@@ -1,0 +1,4 @@
+-r requirements-tk.txt
+pytest
+hypothesis
+pyinstaller

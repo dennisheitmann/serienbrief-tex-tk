@@ -1,0 +1,45 @@
+[
+  {
+    "name": "NAME",
+    "markiert": true,
+    "formen": [
+      "dollar",
+      "dollar"
+    ]
+  },
+  {
+    "name": "NUMMER",
+    "markiert": true,
+    "formen": [
+      "dollar"
+    ]
+  },
+  {
+    "name": "PLZ",
+    "markiert": true,
+    "formen": [
+      "dollar"
+    ]
+  },
+  {
+    "name": "STADT",
+    "markiert": true,
+    "formen": [
+      "dollar"
+    ]
+  },
+  {
+    "name": "STRASSE",
+    "markiert": true,
+    "formen": [
+      "dollar"
+    ]
+  },
+  {
+    "name": "VORNAME",
+    "markiert": true,
+    "formen": [
+      "dollar"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+\documentclass[12pt]{g-brief}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+%\usepackage{enumerate}
+\usepackage{marvosym}
+\usepackage{graphicx}
+
+\makeatletter
+
+%\lochermarke
+\faltmarken
+%\fenstermarken
+%\trennlinien
+%\klassisch
+
+\linespread{1}
+\makeatother
+
+\Name{Max Mustermann}
+%\Unterschrift{Max Mustermann}
+
+\Strasse{Musterweg 1}
+\Zusatz{}
+\Ort{12345 Musterstadt}
+\Land{}
+
+\RetourAdresse{ }
+
+\Telefon{+49 000 0000000}
+\Telefax{}
+\Telex{}
+
+\EMail{test@example.com}
+%\HTTP{www.dennisheitmann.de}
+
+\renewcommand{\blztext}{\footnotesize BIC}
+\renewcommand{\kontotext}{\footnotesize IBAN}
+\Bank{}
+\BLZ{}
+\Konto{}
+
+
+\Adresse{An Herrn\\
+$<$VORNAME$>$ $<$NAME$>$\\
+$<$STRASSE$>$ $<$NUMMER$>$\\
+$<$PLZ$>$ $<$STADT$>$}
+
+%\Betreff{Betreff}
+%\Postvermerk{}
+%\renewcommand{\ihrzeichentext}{}
+%\IhrZeichen{337/5988/0073}
+%\renewcommand{\ihrschreibentext}{}
+%\IhrSchreiben{10. Sep. 2020}
+%\renewcommand{\meinzeichentext}{}
+%\MeinZeichen{}
+
+%\Anlagen{Anlage: ...}
+%\Verteiler{}
+
+\Datum{\today}
+
+\Anrede{Lieber Herr $<$NAME$>$,}
+\Gruss{}{0cm}
+
+\begin{document}
+\begin{g-brief}
+Dies ist ein Testbrief für den Serienbrief-Lauf. Er enthält keine echten Daten. 
+
+Dieser Absatz ist ein Platzhalter für die Prüfung des Zeilenumbruchs.
+
+Dieser Absatz ist ein weiterer Platzhalter für die Prüfung.
+
+Die Bankverbindung ist die IBAN: DE00 0000 0000 0000 0000 00 mit der BIC: TESTDEXXXXX
+
+Dieser Absatz ist ein letzter Platzhalter für die Prüfung der Platzhalterersetzung.
+
+\vskip 1em
+Mit freundlichen Grüßen
+\vskip 1.5em
+Max Mustermann
+\end{g-brief}
+\end{document}
